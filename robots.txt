@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://2oamc0.cn/sitemap.xml
